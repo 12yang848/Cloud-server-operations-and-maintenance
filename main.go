@@ -26,7 +26,7 @@ func main() {
 	// 1. 从环境变量读取 MySQL 密码（如果是本地直接跑，用默认密码）
 	dbPass := os.Getenv("MYSQL_PASSWORD")
 	if dbPass == "" {
-		dbPass = "LuYang@2026"
+		dbPass = "YOU_PASSWORD"
 	}
 
 	// 2. 连接数据库（利用 Docker 内部网络，直接连 my-mysql）
