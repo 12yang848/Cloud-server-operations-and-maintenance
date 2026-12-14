@@ -6,7 +6,6 @@ services:
     ports:
       - "80:80"
       - "443:443"
-      - "8080:80"
     volumes:
       - /var/www/html:/usr/share/nginx/html
       - /root/nginx-conf/default.conf:/etc/nginx/conf.d/default.conf
@@ -18,8 +17,6 @@ services:
   mysql:
     image: mysql:8.0
     container_name: my-mysql
-    ports:
-      - "3306:3306"
     environment:
       MYSQL_ROOT_PASSWORD: LuYang@2026
     volumes:
