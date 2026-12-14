@@ -9,6 +9,7 @@ services:
       - /var/www/html:/usr/share/nginx/html
       - /root/nginx-conf/default.conf:/etc/nginx/conf.d/default.conf
       - /root/nginx-conf/ssl:/etc/nginx/ssl
+      - /root/nginx-conf/nginx.conf:/etc/nginx/nginx.conf
     networks:
       - my-net
     restart: always
