@@ -20,12 +20,10 @@ jobs:
           # 进入你的部署目录并拉取最新代码
           cd /root/github-deploy
           git pull origin main
-          
-          # 将最新代码复制到 Docker Compose 目录
-          cp -r /root/github-deploy/* /root/my-blog-compose/
-          
-          # 重启微服务
+          cp -f main.go go.mod go.sum Dockerfile /root/my-go-blog/
+          cp -f index.html /var/www/html/index.html
+          cp -f docker-compose.yml /root/my-blog-compose/docker-compose.yml
           cd /root/my-blog-compose
-          docker-compose up -d --build
+          docker compose up -d --build
           
           echo "🎉 部署完成！"
